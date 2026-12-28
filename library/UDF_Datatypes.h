@@ -1,5 +1,6 @@
-// SIMCard
+// User-Defined-DataTypes
 
+// SIM Card
 typedef struct {
     char SIMCardId[SIM_CARD_ID_LENGTH+1];
     char username[USER_NAME_LENGTH+1];
